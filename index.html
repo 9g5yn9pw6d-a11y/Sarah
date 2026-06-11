@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sarah ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+    color:white;
+}
+
+.page{
+    display:none;
+    max-width:700px;
+    padding:20px;
+}
+
+.active{
+    display:block;
+}
+
+h1{
+    font-size:3rem;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:white;
+    color:#ff4f81;
+    font-size:1rem;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+p{
+    font-size:1.2rem;
+    line-height:1.6;
+}
+</style>
+</head>
+<body>
+
+<div class="page active" id="page1">
+    <h1>Sarah ❤️</h1>
+    <p>✨ Your smile can brighten even the dullest day.</p>
+    <p>✨ Your kindness makes you even more beautiful.</p>
+    <p>✨ You have a presence that is impossible to ignore.</p>
+    <button onclick="nextPage(2)">Next ➜</button>
+</div>
+
+<div class="page" id="page2">
+    <h1>For Sarah 💕</h1>
+    <p>
+        Sarah, there is something special about you that words can hardly explain.
+        The way you carry yourself, your smile, and your personality make every
+        conversation more enjoyable. You have a charm that naturally stands out,
+        and your beauty is matched by the warmth you bring to others. If someone
+        were asked to describe elegance and sweetness in one person, your name
+        would surely come to mind.
+    </p>
+    <button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<div class="page" id="page3">
+    <h1>❤️</h1>
+    <p style="font-size:2rem;">
+        "Among all the beautiful things in this world, Sarah, your smile remains my favorite."
+    </p>
+</div>
+
+<script>
+function nextPage(page){
+    document.querySelectorAll('.page').forEach(p=>{
+        p.classList.remove('active');
+    });
+    document.getElementById('page'+page).classList.add('active');
+}
+</script>
+
+</body>
+</html>
